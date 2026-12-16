@@ -210,3 +210,9 @@ footer p { margin: 10px 0 0; font-size: .94rem; }
   section { padding: 48px 0; }
   .hero { padding: 52px 0 64px; border-radius: 0 0 30px 30px; }
 }
+
+/* Regelliste */
+.steps.rules { margin-bottom: 8px; }
+.steps.rules li { align-items: flex-start; padding: 16px 20px; }
+.steps.rules p { margin: 0; color: var(--ink); font-size: 1rem; }
+.steps.rules .sn { width: 32px; height: 32px; font-size: .95rem; }
